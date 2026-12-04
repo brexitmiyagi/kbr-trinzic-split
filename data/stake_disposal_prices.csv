@@ -1,0 +1,6 @@
+spinco,parent,date,offer_price,prior_close,how,source
+VNT,FTV,2021-01-14,33.50,33.99,debt-for-equity exchange then public offering,Vontier 424B4 filed 2021-01-14 (EDGAR 0001193125-21-008527): offering price $33.50; close $33.99 on Jan 12 2021
+KD,IBM,2022-05-23,,,"debt-for-equity exchange recorded at $13.95 a share, no priced offering",IBM 10-Q Q2 2022
+GEHC,GE,2023-06-08,78.00,80.48,debt-for-equity exchange plus secondary,GE HealthCare 424B4 filed 2023-06-08 (EDGAR 0001193125-23-163595)
+SOLV,MMM,2025-08-14,73.65,74.38,secondary offering by 3M,Solventum 424B7 filed 2025-08-14 (EDGAR 0001140361-25-031316): price $73.65; close $74.38 on Aug 13 2025
+AMTM,J,2025-03-12,16.50,19.99,debt-for-equity exchange,Amentum 424B4 (12 Mar 2025)

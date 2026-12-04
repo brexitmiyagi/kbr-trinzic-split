@@ -1,0 +1,22 @@
+item,value,source
+kbr_close_2026_12_03,36.67,Seeking Alpha KBR quote page (4:00 PM 12/03/26)
+kbr_shares_2026_10_21,126108987,KBR 10-Q Q3 2026 cover (dei EntityCommonStockSharesOutstanding)
+kbr_quarterly_dividend,0.165,Seeking Alpha KBR dividend history (ex-div 12/15/2026 pay 1/15/2027)
+kbr_beta_24m,0.71,Seeking Alpha KBR summary page risk box (24M Beta)
+kbr_short_interest_pct,6.91,Seeking Alpha KBR summary page risk box
+kbr_ytd_price_return_pct,-8.78,Seeking Alpha KBR momentum page
+kbr_1y_price_return_pct,-16.22,Seeking Alpha KBR momentum page
+kbr_3y_price_return_pct,-30.27,Seeking Alpha KBR momentum page
+wallst_avg_target,44.86,Seeking Alpha KBR sell-side ratings page (8 analysts last 90 days)
+wallst_low_target,40.00,Seeking Alpha KBR sell-side ratings page
+wallst_high_target,50.00,Seeking Alpha KBR sell-side ratings page
+sa_fy2026_eps,4.06,Seeking Alpha KBR estimates (9 analysts)
+sa_fy2027_eps,4.02,Seeking Alpha KBR estimates (9 analysts)
+sa_fy2027_revenue_bn,8.45,Seeking Alpha KBR estimates (9 analysts)
+dgs10_2026_12_02,5.07,FRED DGS10
+sofr_2026_12_02,3.99,FRED SOFR
+fed_funds_2026_12_02,3.89,FRED DFF
+bb_index_yield_2026_12_02,6.97,FRED BAMLH0A1HYBBEY (ICE BofA BB US High Yield effective yield)
+bbb_index_yield_2026_12_02,6.23,FRED BAMLC0A4CBBBEY (ICE BofA BBB US Corporate effective yield)
+damodaran_implied_erp_2026_12_01,4.62,Damodaran home page (trailing 12 month with adjusted payout)
+kbr_price_2026_12_04_1215et,37.54,Seeking Alpha KBR quote page (12:15 PM ET 12/04/26, intraday)

@@ -1,0 +1,7 @@
+company,item,start_date,start_value,end_date,end_value,revenue_start_period,revenue_start,revenue_end_period,revenue_end,period_type,me_exposure,source
+KBR (post-spin),receivables (trade + unbilled),2026-01-02,441,2026-10-02,709,,,,,days given,Middle East 42% of STS revenue in Q3 2026,KBR 10-K FY2025 / 10-Q Q3 2026 less Trinzic Form 10/A (kbr-trinzic-split repo)
+Tecnicas Reunidas,trade and other receivables,2025-12-31,4063.7,2026-06-30,4393.2,H2 2025,3721.8,H1 2026,3060.8,half,Middle East 65% of 2025 revenue (mainly Saudi Arabia and Abu Dhabi),TR H1 2026 results release; TR 2025 consolidated financial statements
+Tecnicas Reunidas (year on year),trade and other receivables,2025-06-30,3439.1,2026-06-30,4393.2,H1 2025,2744.1,H1 2026,3060.8,half,,TR H1 2026 results release
+Saipem,trade receivables + contract assets,2025-12-31,4607,2026-06-30,5146,H2 2025,8286,H1 2026,7345,half,Middle East 31% of H1 2026 revenue (38% H1 2025),Saipem interim consolidated financial report at June 30 2026 (notes 9 and 11; geographic revenue)
+Technip Energies,trade receivables + contract assets (adjusted),2025-12-31,1791.1,2026-06-30,1612.7,H1 2025,3646.4,H1 2026,3653.0,half-yoy-rev,not disclosed in the H1 release,Technip Energies H1 2026 results (Appendix 2.0)
+Fluor (control),receivables + contract assets,2025-12-31,2219,2026-09-30,2273,Q4 2025,4176,Q3 2026,3720,quarter,Middle East and Africa 1.0% of 2025 revenue,Fluor 10-K FY2025 and 10-Q Q3 2026 (SEC XBRL)

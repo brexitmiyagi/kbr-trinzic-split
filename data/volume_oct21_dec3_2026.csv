@@ -1,0 +1,7 @@
+ticker,trading_days,avg_daily_volume,median_daily_volume,source
+VVX,31,355672,301678,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"
+CACI,31,224285,200007,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"
+SAIC,31,465833,412763,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"
+LDOS,31,1055121,907539,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"
+AMTM,31,2610972,2007186,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"
+KBR,31,1874189,1758514,"Seeking Alpha historical prices, daily, Oct 21 to Dec 3 2026"

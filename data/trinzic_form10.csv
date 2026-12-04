@@ -1,0 +1,27 @@
+item,value,source
+internal_cash_distribution_musd,1672,Trinzic Form 10/A 24 Nov 2026 pro forma note
+notes_musd,500,Trinzic Form 10/A (7.250% senior notes due 2035)
+notes_coupon_pct,7.25,Trinzic Form 10/A
+tla_musd,720,Trinzic Form 10/A (5-year term loan A)
+tlb_musd,500,Trinzic Form 10/A (7-year term loan B)
+revolver_musd,500,Trinzic Form 10/A
+tla_initial_margin_pct,1.50,Trinzic Form 10/A (term SOFR plus)
+tlb_margin_pct,2.00,Trinzic Form 10/A (term SOFR plus)
+pro_forma_interest_fy2025_musd,129,Trinzic Form 10/A pro forma (effective rate about 7.1%)
+pro_forma_interest_9m_2026_musd,93,Trinzic Form 10/A pro forma (effective rate about 6.9%)
+pro_forma_effective_rate_fy2025_pct,7.1,Trinzic Form 10/A
+trinzic_shares_issued,78719717,Trinzic Form 10/A
+distribution_ratio_trinzic_per_kbr,0.5,Trinzic Form 10/A (assumed one Trinzic share for every two KBR shares)
+max_retained_pct,19.9,Trinzic Form 10/A
+adj_ebitda_fy2025_musd,444,Trinzic Form 10/A
+adj_ebitda_9m_2026_musd,375,Trinzic Form 10/A
+adj_ebitda_9m_2025_musd,336,Trinzic Form 10/A
+revenue_9m_2026_musd,3870,Trinzic Form 10/A
+jv_addback_9m_2026_musd,8,Trinzic Form 10/A (share of JV interest tax and D&A)
+pension_excluded_9m_2026_musd,27,Trinzic Form 10/A (net periodic pension benefit taken out)
+nasa_2027_revenue_headwind_musd,200,Trinzic Form 10/A MD&A
+net_leverage_at_separation_x,3.15,Trinzic Investor Day 12 Nov 2026 slide 46
+target_ebitda_margin_2027_29_pct,9.0,Trinzic Investor Day (9%+)
+target_cum_ocf_2027_29_musd,700,Trinzic Investor Day (>$700M)
+ocf_2023_2025_before_interest_musd,700,Trinzic Investor Day slide 45
+ltm_adj_ebitda_q3_2026_musd,483,Trinzic Investor Day slide 42

@@ -1,0 +1,13 @@
+item,value,source
+comvest_term_loan_principal_2025_12_31_kusd,18723,John Hancock Comvest Private Income Fund 10-K FY2025 schedule of investments
+comvest_term_loan_principal_2026_09_30_kusd,18723,John Hancock Comvest Private Income Fund 10-Q Q3 2026 schedule of investments
+comvest_revolver_drawn_2026_09_30_kusd,1260,same
+comvest_revolver_unfunded_2026_09_30_kusd,3010,same (unfunded commitments table)
+loan_terms,"SOFR + 5.00% (1.00% floor), maturity 10/3/2030",same
+public_holders_found,1,"EDGAR full-text search for ""Brown & Root Industrial Services"" Oct 2025 to Dec 4 2026: only KBR and the Comvest fund"
+partner_sale_date,2025-10-06,"KBR 10-K FY2025 note: ""On October 6, 2025, our joint venture partner in BRIS sold its ownership interest to a third party"""
+distribution_to_kbr_musd,79,"KBR 10-K FY2025: ""Prior to the closing of this sale, funds were distributed by BRIS during fiscal 2025 to return capital to its owners. Of the funds distributed, KBR received $79 million"""
+return_of_investment_fy2025_musd,82,KBR 10-K FY2025 cash flow discussion
+kbr_contribution_2026_musd,115,"KBR 10-K FY2025: ""We contributed $115 million in cash to BRIS in fiscal 2026"" for the welding and turnaround acquisition"
+comvest_term_loan_fair_value_2026_09_30_kusd,18629,"John Hancock Comvest Private Income Fund consolidated schedule of investments, Sep 30 2026 (principal 18,723, amortized cost 18,487)"
+comvest_term_loan_fair_value_2025_12_31_kusd,18442,"same fund, Dec 31 2025 schedule (principal 18,723, amortized cost 18,450)"

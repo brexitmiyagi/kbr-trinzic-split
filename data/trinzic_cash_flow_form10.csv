@@ -1,0 +1,43 @@
+item,fy2023,fy2024,fy2025,9m2025,9m2026,source
+ocf_continuing_musd,113,168,420,350,340,"Trinzic Form 10/A (24 Nov 2026) combined and condensed combined statements of cash flows, total cash flows provided by operating activities - continuing operations"
+accounts_receivable_change,39,12,40,-30,55,same
+contract_assets_change,16,-3,15,27,-25,same
+accounts_payable_change,-42,4,-60,-54,-8,same
+contract_liabilities_change,-16,19,26,36,9,same
+accrued_salaries_change,11,-27,-19,32,17,same
+other_assets_liabilities_change,-1,-35,83,76,15,same
+pension_funding,-9,-62,-1,,,same (not shown separately in the nine-month statements)
+cash_paid_for_interest,,,7,,,same (supplemental)
+receivables_sold_outstanding_end,135,106,65,65,65,"Form 10/A note on sales of receivables (balance sold to financial institutions; FY2023 is FY2024's beginning balance)"
+receivables_sold_in_period,,3117,2143,1937,935,same
+unapproved_change_order_resolved_musd,,,128,128,,"KBR 10-Q Q3 2026 note 5: resolution of an MTS unapproved change order of $128m in the nine months to Oct 3 2025"
+current_income_tax_musd,59,55,71,,,"Trinzic Form 10/A combined financial statements, income tax note: current provision (federal, foreign, state) for continuing operations"
+total_income_tax_provision_musd,50,70,82,,,same (current plus deferred)
+cash_paid_income_taxes_musd,14,13,13,,,"Form 10/A combined statements of cash flows, supplemental: cash paid for income taxes (net of refunds); 2025 federal was a $2m refund"
+cash_paid_for_interest_all_years,8,9,7,,,same supplemental
+deferred_income_tax_cf,-9,15,11,,,cash flow add-back for deferred tax
+equity_earnings_cf,-33,-32,-33,,,cash flow: equity in earnings of unconsolidated affiliates (fy2025 is the first column)
+distributions_from_affiliates,23,27,23,,,"cash flow: distributions of earnings from unconsolidated affiliates (order fy2025, fy2024, fy2023 in the filing is 23, 27, 23)"
+capex_musd,22,27,24,19,16,"cash flow: purchases of property, plant and equipment (filing order fy2025 24, fy2024 27, fy2023 22; 9M 2026 19, 9M 2025 16)"
+legacy_legal_settlement_musd,155,,,,,"Form 10/A income statement: legacy legal fees and settlements of $155m in fiscal 2023 (excluded from adjusted EBITDA)"
+contract_assets_end,,68,56,,82,"Form 10/A balance sheets (FY2024 end Jan 3 2025: 68; FY2025 end Jan 2 2026: 56; Oct 2 2026: 82)"
+contract_liabilities_end,,73,102,,111,"Form 10/A balance sheets (Jan 3 2025: 73; Jan 2 2026: 102; Oct 2 2026: 111)"
+other_assets_noncurrent_end,,101,20,,27,"Form 10/A balance sheets (other assets fell from 101 to 20 in 2025, consistent with the $128m claim being collected)"
+operating_income_musd,162,317,377,,,"Form 10/A combined statements of operations (includes equity in earnings of affiliates; 2023 includes $155m legacy legal settlements)"
+depreciation_amortization_cf,75,89,103,80,76,Form 10/A cash flow statements
+other_noncash_cf,-12,-40,-15,,,"cash flow: Other (adjustments to reconcile net income)"
+operating_lease_payments_cf,-29,-34,-43,,,cash flow: payments on operating lease obligations
+payments_from_affiliates_cf,18,9,9,10,10,"cash flow: payments from unconsolidated affiliates, net"
+interest_expense_book,20,19,13,,,Form 10/A statements of operations
+other_nonoperating_book,-10,-2,-1,,,same
+net_income_continuing,82,226,281,211,221,same
+transfers_parent_equity,5,602,-365,,,"Form 10/A combined statements of equity: transfers from (to) parent, net"
+transfers_parent_cash,-6,574,-349,,,"Form 10/A cash flow statements, financing: transfers from (to) parent"
+aspire_vie_liabilities_end,,197,149,,,"Form 10/A note on consolidated VIEs: Aspire Defence subcontracting entities total liabilities (Jan 3 2025: 197; Jan 2 2026: 149). MD&A: 'In fiscal 2025, the accounts payable cash outflow included a contractual repayment made by the Aspire Defence subcontracting entities' (amount not disclosed)"
+aspire_short_term_investments_end,,83,11,,31,"Form 10/A cash note (c): short-term investments held by Aspire Defence subcontracting entities"
+pension_benefit_in_adj_ebitda,-40,-47,-43,,,Form 10/A Adjusted EBITDA reconciliation: net periodic pension benefit removed
+acq_integration_restructuring,4,16,7,,,same reconciliation
+legacy_legal_in_adj_ebitda,155,24,0,,,same reconciliation (2024 $24m)
+depreciation_ppe,19,22,21,,,"Form 10/A PP&E note: depreciation expense including finance ROU assets"
+intangibles_amortization,33,40,52,,,Form 10/A intangibles note
+operating_rou_amortization,23,27,30,,,"Form 10/A lease note: operating lease cost includes ROU asset amortization"

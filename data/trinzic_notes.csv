@@ -1,0 +1,8 @@
+item,value,source
+coupon_pct,7.25,KBR 8-K Nov 24 2026 ex99.2 (pricing release Nov 19 2026)
+size_musd,500,same
+maturity_year,2035,same
+settlement,2026-12-04,Trinzic Form 10/A: expected to close on December 4 2026
+issue_price,not disclosed in the pricing release,
+ust7_2026_11_19_pct,4.94,FRED DGS7
+ust10_2026_11_19_pct,5.04,FRED DGS10

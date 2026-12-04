@@ -1,0 +1,28 @@
+item,value,source
+sts_equity_earnings_9m_2026_musd,130,KBR 10-Q Q3 2026 segment table (STS column)
+mts_equity_earnings_9m_2026_musd,37,KBR 10-Q Q3 2026 segment table (MTS column)
+sts_equity_earnings_q3_2026_musd,48,KBR 10-Q Q3 2026 segment table
+mts_equity_earnings_q3_2026_musd,16,KBR 10-Q Q3 2026 segment table
+lng_contribution_9m_2026_musd,115,KBR Q3 2026 call (CFO: about $115 million)
+lng_contribution_q4_2026_mid_musd,30,KBR Q3 2026 call ($25 million to $35 million in Q4)
+equity_method_book_value_q3_2026_musd,242,KBR 10-Q Q3 2026 rollforward (ending balance)
+effective_tax_rate_9m_2026_pct,22.6,KBR Q3 2026 release: provision 96 on pretax 424 (328+96)
+bris_term_loan_spread_pct,5.00,John Hancock Comvest Private Income Fund 10-Q Q3 2026 schedule of investments (SOFR + 5.00%)
+bris_term_loan_rate_pct,8.73,same (all-in rate at 30 Sep 2026)
+bris_term_loan_maturity,2030.0,same (maturity 10/3/2030)
+consensus_eps_2026,4.06,Seeking Alpha KBR estimates (9 analysts, Dec 3 2026)
+consensus_eps_2027,4.02,Seeking Alpha KBR estimates (9 analysts)
+consensus_revenue_2026_musd,8020,Seeking Alpha KBR estimates
+consensus_revenue_2027_musd,8450,Seeking Alpha KBR estimates
+kbr_ev_sa_musd,6960,Seeking Alpha KBR capital structure (Dec 3 2026)
+kbr_ev_ebitda_fwd,6.86,Seeking Alpha KBR valuation metrics (Dec 3 2026)
+kbr_pe_fwd,9.04,Seeking Alpha KBR valuation metrics
+d_and_a_mts_9m_2026_musd,75,KBR Q3 2026 release reconciliation
+d_and_a_sts_9m_2026_musd,32,KBR Q3 2026 release reconciliation
+d_and_a_corp_9m_2026_musd,19,KBR Q3 2026 release reconciliation
+amortization_2027e_musd,57,KBR 2025 10-K expected amortization schedule
+capex_9m_2026_musd,36,KBR Q3 2026 release cash flow
+consensus_eps_2027_low,3.83,Seeking Alpha KBR earnings estimates page (rechecked 4 Dec 2026)
+consensus_eps_2027_high,4.25,Seeking Alpha KBR earnings estimates page (rechecked 4 Dec 2026)
+consensus_revenue_2027_low_musd,8240,Seeking Alpha KBR earnings estimates page (rechecked 4 Dec 2026)
+consensus_revenue_2027_high_musd,8630,Seeking Alpha KBR earnings estimates page (rechecked 4 Dec 2026)

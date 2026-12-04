@@ -1,0 +1,5 @@
+item,value,source
+kbr_weighted_avg_rate_9m_2026_pct,5.00,KBR 10-Q Q3 2026 item 3 (net of swaps)
+kbr_fixed_rate_debt_musd,1809,KBR 10-Q Q3 2026 item 3
+kbr_variable_rate_debt_musd,748,KBR 10-Q Q3 2026 item 3
+kbr_term_loan_b_margin_pct,2.00,KBR 10-Q Q3 2026 note 8 (term SOFR plus)

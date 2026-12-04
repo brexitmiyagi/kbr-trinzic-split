@@ -1,0 +1,8 @@
+mandate,etf_count,kbr_shares,tickers,source
+all ETFs,160,25103895,,etfbeacon.com/stock/KBR (8 pages) read 2026-12-04; my name-based classification
+S&P MidCap 400 trackers and variants,13,8574897,IJH MDY XMHQ SPMD IJJ IVOO MDYV GRPM IVOV RWK RFV QVMM DMRM,same
+dividend or income,9,1027996,VYM DGRO DON MDPL CVY ONEY DIVB DTD SPDG,same
+ESG or sustainability,6,203115,ESML NUSC DFSU FSST AVSU JCTR,same
+aerospace and defense,5,732318,PPA IDEF MISL DUTY WDGF,same
+technology,8,1596292,FXL IYW TDIV KOMP ROKT FITE TDVI SMDX,same
+industrials or infrastructure,3,206354,VIS FIDU FLM,same

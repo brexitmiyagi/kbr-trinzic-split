@@ -1,0 +1,6 @@
+date,fee_annual_pct,shares_available,source
+2026-11-27,0.4135,850000,IBorrowDesk (Interactive Brokers lending data) API /api/ticker/KBR
+2026-12-01,0.4244,1100000,same
+2026-12-02,0.4140,1400000,same
+2026-12-03,0.4139,1600000,same
+2025-12-05 to 2026-12-03 range,0.25-0.551,,same

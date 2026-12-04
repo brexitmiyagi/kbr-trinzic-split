@@ -1,0 +1,10 @@
+period,segment,reported_adj_ebitda,jv_addback,prior_year_adj_ebitda,source
+Q1 2026,KBR,251,14,248,KBR Q1 2026 release (8-K 5 May 2026) non-GAAP reconciliation
+Q2 2026,KBR,258,13,242,KBR Q2 2026 release (8-K 30 Jul 2026)
+Q3 2026,KBR,268,17,240,KBR Q3 2026 release (8-K 29 Oct 2026)
+Q1 2026,STS,137,13,135,KBR Q1 2026 release
+Q2 2026,STS,123,10,134,KBR Q2 2026 release
+Q3 2026,STS,147,13,128,KBR Q3 2026 release
+Q1 2026,MTS,138,1,139,KBR Q1 2026 release
+Q2 2026,MTS,158,3,136,KBR Q2 2026 release
+Q3 2026,MTS,145,4,138,KBR Q3 2026 release

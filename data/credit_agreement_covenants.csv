@@ -1,0 +1,6 @@
+borrower,document,test,limit,period,source
+KBR,Amendment to Credit Agreement (8-K Nov 24 2026 ex10-1),Consolidated Net Leverage Ratio max,4.00x,ongoing,https://www.sec.gov/Archives/edgar/data/1357615/000114036126045503/ef20086347_ex10-1.htm
+KBR,Amendment to Credit Agreement (8-K Nov 24 2026 ex10-1),Consolidated Interest Coverage Ratio min,3.00x,ongoing,https://www.sec.gov/Archives/edgar/data/1357615/000114036126045503/ef20086347_ex10-1.htm
+Trinzic,Syndicated Facility Agreement (8-K Nov 24 2026 ex10-2),Consolidated Net Leverage Ratio max,4.50x,first test date through about Sep 30 2027,https://www.sec.gov/Archives/edgar/data/1357615/000114036126045503/ef20086347_ex10-2.htm
+Trinzic,Syndicated Facility Agreement (8-K Nov 24 2026 ex10-2),Consolidated Net Leverage Ratio max,4.25x,after about Sep 30 2027,https://www.sec.gov/Archives/edgar/data/1357615/000114036126045503/ef20086347_ex10-2.htm
+Trinzic,Syndicated Facility Agreement (8-K Nov 24 2026 ex10-2),Consolidated Interest Coverage Ratio min,2.50x,ongoing,https://www.sec.gov/Archives/edgar/data/1357615/000114036126045503/ef20086347_ex10-2.htm

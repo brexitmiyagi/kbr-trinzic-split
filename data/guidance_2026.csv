@@ -1,0 +1,6 @@
+item,value,source
+adj_ebitda_guide_low,980,KBR Q4 2025 release 26 Feb 2026; reaffirmed 5 May 30 Jul 29 Oct
+adj_ebitda_guide_high,1040,same
+adj_ebitda_fy2025,968,KBR Q3 2026 release (TTM at 2 Jan 2026) and Q4 2025 release (+4% at midpoint)
+fy2025_revenue,7786,KBR 2025 10-K
+addback_2025_estimate_bp,20,KBR releases footnote: estimated impact to fiscal 2025 margins approximately 20 basis points

@@ -1,0 +1,6 @@
+item,q3_2025,q3_2026,source
+brent_avg_usd,69.03,96.30,FRED DCOILBRENTEU daily (data/brent_fred_daily.csv) averaged by quarter
+saudi_crude_exports_jul_mbpd,5.994,4.125,JODI via Reuters (Business Recorder / BOE Report) Sep 22 2025 and Sep 22 2026
+saudi_crude_exports_aug_mbpd,6.407,4.450,JODI via Reuters Oct 22 2025; Aug 2026 = Sep 2026 less 0.929 (Reuters Nov 19 2026 and Longbridge)
+saudi_crude_exports_sep_mbpd,6.460,5.379,JODI via Reuters Nov 19 2025 and Nov 19 2026
+saudi_oil_revenue_sar_bn,150.8,116.5,MoF Q3 budget performance report as reported by Arab News and Saudi Gazette

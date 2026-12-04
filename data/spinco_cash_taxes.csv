@@ -1,0 +1,13 @@
+company,parent,spin_date,period,status,cash_taxes_paid_musd,tax_expense_musd,source
+Solventum,3M,2024-04-01,FY2022,carve-out,0,349,"Solventum 10-K FY2024 (filed 2025-02-28), SEC XBRL IncomeTaxesPaidNet and IncomeTaxExpenseBenefit"
+Solventum,3M,2024-04-01,FY2023,carve-out,0,321,"Solventum 10-K FY2025 (filed 2026-02-27), SEC XBRL"
+Solventum,3M,2024-04-01,FY2024,spin year (from Apr 1),244,127,same
+Solventum,3M,2024-04-01,FY2025,standalone,181,157,same
+Vontier,Fortive,2020-10-09,FY2020,mostly carve-out (to Oct 9),5,118,"Vontier 10-K FY2020 (filed 2021-02-25) and FY2022 10-K, SEC XBRL IncomeTaxesPaid and IncomeTaxExpenseBenefit"
+Vontier,Fortive,2020-10-09,FY2022,standalone,167,126,"Vontier 10-K FY2024 (filed 2025-02-13), SEC XBRL"
+Kyndryl,IBM,2021-11-03,CY2021,mostly carve-out (to Nov 3),12,402,"Kyndryl 10-K transition period (filed 2024-05-30 restatement), SEC XBRL IncomeTaxesPaidNet and IncomeTaxExpenseBenefit"
+Kyndryl,IBM,2021-11-03,FY to Mar 2023,first standalone year,167,524,"Kyndryl 10-K/A (filed 2026-02-17), SEC XBRL"
+Kyndryl,IBM,2021-11-03,FY to Mar 2024,standalone,191,172,"Kyndryl 10-K FY2026 (filed 2026-05-29), SEC XBRL"
+GE HealthCare,GE,2023-01-03,FY2022,carve-out,851,563,"GE HealthCare 10-K FY2024 (filed 2025-02-13), SEC XBRL"
+GE HealthCare,GE,2023-01-03,FY2023,standalone,474,743,"GE HealthCare 10-K FY2025 (filed 2026-02-04), SEC XBRL"
+Trinzic,KBR,2027-01-04,FY2025,carve-out,13,82,"Trinzic Form 10/A (current tax 71)"

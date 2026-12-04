@@ -1,0 +1,23 @@
+item,value_musd,source
+revenue_9m_2026,5935,KBR Q3 2026 release
+mts_revenue_9m_2026,3870,KBR Q3 2026 release
+sts_revenue_9m_2026,2065,KBR Q3 2026 release
+adj_ebitda_9m_2026,777,KBR Q3 2026 release
+mts_adj_ebitda_9m_2026,441,KBR Q3 2026 release
+sts_adj_ebitda_9m_2026,407,KBR Q3 2026 release
+sts_adj_ebitda_9m_2025,397,KBR Q3 2026 release
+corporate_9m_2026,-71,KBR Q3 2026 release
+corporate_q3_2026,-24,KBR Q3 2026 release
+net_debt_2026_10_02,2118,KBR Q3 2026 release
+ttm_adj_ebitda_2026_10_02,1015,KBR Q3 2026 release
+cash_2026_10_02,439,KBR Q3 2026 release
+fy2026_guide_ebitda_low,980,KBR Q3 2026 release
+fy2026_guide_ebitda_high,1040,KBR Q3 2026 release
+spin_costs_9m_2026,70,KBR Q3 2026 release (spin-off costs and other charges)
+interest_expense_9m_2026,108,KBR 10-Q Q3 2026
+term_loan_a,957,KBR 10-Q Q3 2026 note 8
+term_loan_b,975,KBR 10-Q Q3 2026 note 8
+senior_notes_4_75_2028,250,KBR 10-Q Q3 2026 note 8
+revolver,375,KBR 10-Q Q3 2026 note 8
+gross_debt_before_costs,2557,KBR 10-Q Q3 2026 note 8 (sum of the four)
+pension_benefit_9m_2026,27,KBR 10-Q Q3 2026 (net periodic pension benefit)

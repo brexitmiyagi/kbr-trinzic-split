@@ -1,0 +1,13 @@
+item,period,value,unit,who_said_it,source,url
+force_majeure_on_foreign_operated_fields,2026-03,declared,,Iraq oil ministry officials (Reuters),"World Oil / Reuters, Mar 20 2026",https://worldoil.com/news/2026/3/20/iraq-declares-force-majeure-on-foreign-oilfields-as-hormuz-disruption-halts-exports/
+basra_oil_company_output_before,2026-03,3.3,m bpd,Iraq oil ministry (Reuters),same,same
+basra_oil_company_output_after,2026-03,0.9,m bpd,Iraq oil ministry (Reuters),same,same
+crude_exports,2026-02,100,m barrels,Oil Ministry figures (The National),"The National, Aug 4 2026",https://www.thenationalnews.com/news/mena/2026/08/04/iraq-struggles-with-july-salary-payments-as-oil-revenue-fails-to-cover-budget/
+crude_exports,2026-07,42,m barrels,"Ali Al Shatari, director general of SOMO (The National)",same,same
+oil_revenue,2026-02,6.8,$bn,The National (no named source in the sentence),same,same
+oil_share_of_budget,2026,at least 90,%,The National,same,same
+july_salaries,2026-07,paid late for many public employees,,The National; senior Finance Ministry official quoted,same,same
+export_rate_when_government_took_office,2026-05,0.2,m bpd,"Oil Minister Basim Khudair (INA, via The National and Iraq Business News)","The National, Nov 26 2026",https://www.thenationalnews.com/business/energy/2026/11/26/iraqs-oil-revenues-hit-88bn-as-it-prepares-to-ask-for-higher-opec-quota/
+export_rate_late_november,2026-11,3.6,m bpd,Oil Minister (INA),same,same
+oil_revenue,2026-10,8.8,$bn,"Oil ministry (The National says crude exports; Iraq Business News says oil revenues)",same,same
+kbr_majnoon,2018-05,EPCM contract for Basra Oil Company on the Majnoon field,,KBR,KBR press release,https://www.kbr.com/en/insights-news/press-release/kbr-awarded-epcm-contract-boc-develop-majnoon-field-iraq

@@ -1,0 +1,11 @@
+ticker,group,ev_ebitda_ttm,ev_ebitda_fwd,ev_sales_fwd,source
+AMTM,government services,9.52,8.13,0.68,Seeking Alpha valuation metrics 12/03/26
+VVX,government services,10.66,9.35,0.67,Seeking Alpha valuation metrics 12/03/26
+LDOS,government services,9.61,9.51,1.28,Seeking Alpha valuation metrics 12/03/26
+SAIC,government services,12.10,12.53,1.31,Seeking Alpha valuation metrics 12/03/26
+BAH,government services,13.04,12.57,1.41,Seeking Alpha valuation metrics 12/04/26 read
+CACI,government services,16.54,14.82,1.91,Seeking Alpha valuation metrics 12/04/26 read
+PSN,government services,15.92,14.13,1.18,Seeking Alpha valuation metrics 12/04/26 read
+J,engineering,14.00,13.04,1.20,Seeking Alpha valuation metrics 12/03/26
+FLR,engineering,12.05,8.22,0.30,Seeking Alpha valuation metrics 12/03/26
+KBR,whole company,10.02,6.86,0.87,Seeking Alpha valuation metrics 12/03/26 (SA's EBITDA definition; 5-year average forward 10.97x)
