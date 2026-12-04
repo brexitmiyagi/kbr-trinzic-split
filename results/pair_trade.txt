@@ -1,0 +1,11 @@
+KBR $37.54, my Trinzic value $30.98; retained stake 15.67m shares
+  TZIC  implied KBR  my KBR  TZIC up  KBR up     gap
+ 22.00        26.38   21.13   +40.8%  -19.9%  +60.3%
+ 24.00        25.38   21.38   +29.1%  -15.8%  +44.4%
+ 26.00        24.38   21.62   +19.2%  -11.3%  +30.0%
+ 28.00        23.38   21.86   +10.6%   -6.5%  +16.7%
+ 30.00        22.38   22.11    +3.3%   -1.2%   +4.1%
+ 32.00        21.38   22.35    -3.2%   +4.6%   -8.2%
+ 34.00        20.38   22.59    -8.9%  +10.9%  -20.2%
+pair is on (gap >= 10 points) while TZIC is under $29.05; the gap is zero at $30.66
+at TZIC $29.05: implied post-spin KBR $22.85, my value $21.99

@@ -1,0 +1,4 @@
+betas: Trinzic 0.94, post-spin KBR 1.10; beta-neutral short $0.86 of post-spin KBR per $1.00 of TZIC
+entry: only after KBR's stake sale, with TZIC under about $29.05 at KBR $37.54 (a 10 point gap)
+exit: gap closes, TZIC about $30.66 at today's KBR price
+stop: gap 10 points wider than at entry (20 points if entered at exactly 10)

@@ -1,0 +1,2 @@
+69 numbers in the article; 64 matched to repo output, data or the filed-figures list
+check by hand: ['2.41', '200,000', '900,000', '97', '971']

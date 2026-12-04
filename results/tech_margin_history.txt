@@ -1,0 +1,11 @@
+2018: revenue 297m, segment EBITDA 85m (28.6%), after a revenue share of corporate SG&A 26.6%
+2019: revenue 374m, segment EBITDA 96m (25.7%), after a revenue share of corporate SG&A 23.6%
+2020: revenue 303m, segment EBITDA 87m (28.7%), after a revenue share of corporate SG&A 27.2%
+average 2018-2020: revenue 325m, EBITDA margin after corporate 25.8%
+
+my slice: 957m of revenue at 18% = 172m. If technology is still about 325m at 25.8%,
+  my 18% implies 14.0% on the other 632m of advisory and consulting (KBR's advisory peers: high teens)
+  advisory at 14%: slice margin 18.0%, value $37.88 SELL
+  advisory at 17%: slice margin 20.0%, value $38.75 SELL
+  advisory at 19%: slice margin 21.3%, value $39.33 HOLD
+slice margin at which the multiples value reaches the HOLD line ($38.96): 20.5%

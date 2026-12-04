@@ -1,0 +1,4 @@
+Blume-adjusted 24m beta 0.81: cost of equity 8.79%, value $39.21, return +4.4%, SELL line +3.79%, BUY line +13.79% -> HOLD
+   SELL above $37.77, BUY below $34.45
+raw 24m beta 0.71: cost of equity 8.35%, value $39.21, return +4.4%, SELL line +3.35%, BUY line +13.35% -> HOLD
+   SELL above $37.93, BUY below $34.59

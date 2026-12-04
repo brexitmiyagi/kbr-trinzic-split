@@ -1,0 +1,8 @@
+KBR (post-spin)                    2026-01-02    441.0 -> 2026-10-02    709.0 (+61%); about 64 -> 94 days (+30), from the kbr-trinzic-split repo; ME: Middle East 42% of STS revenue in Q3 2026
+Tecnicas Reunidas                  2025-12-31   4063.7 -> 2026-06-30   4393.2 (+8%);   199 ->   262 days (+63); ME: Middle East 65% of 2025 revenue (mainly Saudi Arabia and Abu Dhabi)
+Tecnicas Reunidas (year on year)   2025-06-30   3439.1 -> 2026-06-30   4393.2 (+28%);   229 ->   262 days (+33); ME: 
+Saipem                             2025-12-31   4607.0 -> 2026-06-30   5146.0 (+12%);   101 ->   128 days (+26); ME: Middle East 31% of H1 2026 revenue (38% H1 2025)
+Technip Energies                   2025-12-31   1791.1 -> 2026-06-30   1612.7 (-10%); revenue +0.2% y/y; balances -10.0%; ME: not disclosed in the H1 release
+Fluor (control)                    2025-12-31   2219.0 -> 2026-09-30   2273.0 (+2%);    48 ->    56 days (+7); ME: Middle East and Africa 1.0% of 2025 revenue
+Worley                             DSO 2025-06-30: 52.0 days
+Worley                             DSO 2026-06-30: 44.3 days

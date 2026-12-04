@@ -1,0 +1,25 @@
+post-spin KBR own operations 2027E 278m: advisory/technology slice 172m (30% of $3,190m revenue at 18%) at 12.05x, the rest 106m at 6.3x
+  blended multiple on own operations 9.86x (one multiple of 8.5x on everything gives $34.30)
+base value $37.88 (+0.9%) SELL: Trinzic $30.98 a share ($15.49 per KBR share), post-spin KBR $22.23
+
+sensitivity to the advisory split (value per KBR share)
+  advisory 9.2x (KBR's low end)              $ 33.99  -9.5% SELL
+  advisory 14.9x (KBR's high end)            $ 41.77 +11.3% HOLD
+  advisory margin 15%                        $ 36.57  -2.6% SELL
+  advisory margin 21%                        $ 39.19  +4.4% HOLD
+  advisory share 25%                         $ 36.57  -2.6% SELL
+  advisory share 35%                         $ 39.19  +4.4% HOLD
+  rest at 7.1x (broader lifecycle low end)   $ 38.55  +2.7% SELL
+  everything at 8.5x                         $ 34.88  -7.1% SELL
+  both high (14.9x and 21%)                    $ 43.73 +16.5% BUY
+
+receivables days: ~64 at Jan 2, ~94 at Oct 2
+  2027E receivables back to ~64 days  : working capital +152m, FCF 377m, yield on my equity value 13.5%
+  2027E receivables stays at ~94 days : working capital -110m, FCF 115m, yield on my equity value 4.1%
+
+like for like: both companies' 2027E net income before amortization 420m over 126.1m KBR shares = $3.33 vs consensus $4.02 (-17%); LNG step-down $0.61 of the $0.69 gap
+
+scenarios: bull $47.19, base $37.88, bear $28.81; weighted $37.94 (+1.1%) SELL
+
+per half: Trinzic $30.98 a share at 8.5x; at the government services median 12.5x it would be $51.87
+post-spin KBR $22.23; with receivables stuck at 94 days and no LNG in 2027 it would be about $19.81

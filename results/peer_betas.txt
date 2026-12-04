@@ -1,0 +1,20 @@
+KBR check: raw 2-year weekly beta 0.73 (Seeking Alpha 24-month: 0.71)
+
+energy and projects (for post-spin KBR)
+  FLR       Blume beta 1.24, net debt/market cap 0.00, unlevered 1.24
+  WOR.AX    Blume beta 0.94, net debt/market cap 0.33, unlevered 0.75
+  TE.PA     Blume beta 0.98, net debt/market cap 0.00, unlevered 0.98
+  MAIRE.MI  Blume beta 1.18, net debt/market cap 0.07, unlevered 1.12
+  median unlevered 1.05
+
+government services (for Trinzic)
+  LDOS      Blume beta 0.82, net debt/market cap 0.35, unlevered 0.65
+  SAIC      Blume beta 0.59, net debt/market cap 0.35, unlevered 0.46
+  CACI      Blume beta 0.78, net debt/market cap 0.32, unlevered 0.62
+  BAH       Blume beta 0.67, net debt/market cap 0.38, unlevered 0.52
+  VVX       Blume beta 0.91, net debt/market cap 0.33, unlevered 0.73
+  AMTM      Blume beta 1.15, net debt/market cap 0.54, unlevered 0.81
+  median unlevered 0.64
+
+post-spin KBR: relevered beta 1.10 at net debt/equity 0.06, cost of equity 10.15%
+Trinzic: relevered beta 0.94 at net debt/equity 0.62, cost of equity 9.43%

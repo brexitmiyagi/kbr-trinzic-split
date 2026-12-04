@@ -1,0 +1,5 @@
+from first regular-way close    6 months (2024-09-30 to 2025-03-31): Amentum -43.6%, Jacobs -7.2%, Amentum minus Jacobs -36.3%
+from first regular-way close   12 months (2024-09-30 to 2025-09-30): Amentum -25.7%, Jacobs +16.7%, Amentum minus Jacobs -42.4%
+from the stake exchange         6 months (2025-03-10 to 2025-09-08): Amentum +29.8%, Jacobs +18.9%, Amentum minus Jacobs +10.9%
+from the stake exchange        12 months (2025-03-10 to 2026-03-10): Amentum +55.1%, Jacobs +8.8%, Amentum minus Jacobs +46.3%
+Amentum first regular-way close $32.25; low before July 2025 $16.43 (-49%)

@@ -1,0 +1,15 @@
+Bull  25%  $ 47.19  +25.7%  Street keeps KBR's EBITDA definition; Trinzic trades like Leidos (9.5x); post-spin KBR at 10x; KZJV wins the Plaquemines expansion
+Base  50%  $ 34.88   -7.1%  JVs valued on their own; 8.5x both halves; LNG leftover $43m at 1x
+Bear  25%  $ 27.75  -26.1%  Trinzic loses 5% of EBITDA on 2027-28 recompetes; no LNG income in 2027; 7.5x both halves
+probability-weighted value $36.18 (-3.6%)
+
+cost of equity sensitivity (rating on the probability-weighted value)
+  beta raw 0.71   ERP 4.12%: CoE 8.00%, SELL line +3.00% -> SELL
+  beta raw 0.71   ERP 4.62%: CoE 8.35%, SELL line +3.35% -> SELL
+  beta raw 0.71   ERP 5.12%: CoE 8.71%, SELL line +3.71% -> SELL
+  beta Blume 0.81 ERP 4.12%: CoE 8.39%, SELL line +3.39% -> SELL
+  beta Blume 0.81 ERP 4.62%: CoE 8.79%, SELL line +3.79% -> SELL
+  beta Blume 0.81 ERP 5.12%: CoE 9.20%, SELL line +4.20% -> SELL
+  beta 1.00       ERP 4.12%: CoE 9.19%, SELL line +4.19% -> SELL
+  beta 1.00       ERP 4.62%: CoE 9.69%, SELL line +4.69% -> SELL
+  beta 1.00       ERP 5.12%: CoE 10.19%, SELL line +5.19% -> SELL

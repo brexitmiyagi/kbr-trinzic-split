@@ -1,0 +1,15 @@
+Solventum      FY2022           carve-out                    cash taxes     0m on tax expense  349m =    0%
+Solventum      FY2023           carve-out                    cash taxes     0m on tax expense  321m =    0%
+Solventum      FY2024           spin year (from Apr 1)       cash taxes   244m on tax expense  127m =  192%
+Solventum      FY2025           standalone                   cash taxes   181m on tax expense  157m =  115%
+Vontier        FY2020           mostly carve-out (to Oct 9)  cash taxes     5m on tax expense  118m =    4%
+Vontier        FY2022           standalone                   cash taxes   167m on tax expense  126m =  133%
+Kyndryl        CY2021           mostly carve-out (to Nov 3)  cash taxes    12m on tax expense  402m =    3%
+Kyndryl        FY to Mar 2023   first standalone year        cash taxes   167m on tax expense  524m =   32%
+Kyndryl        FY to Mar 2024   standalone                   cash taxes   191m on tax expense  172m =  111%
+GE HealthCare  FY2022           carve-out                    cash taxes   851m on tax expense  563m =  151%
+GE HealthCare  FY2023           standalone                   cash taxes   474m on tax expense  743m =   64%
+Trinzic        FY2025           carve-out                    cash taxes    13m on tax expense   82m =   16%
+
+carve-outs that paid under 10% of their tax expense in cash: Kyndryl, Solventum, Vontier (3 of 4); GE HealthCare paid its taxes in its carve-out history
+once standalone, cash taxes went from near zero to: Solventum 244m (spin year) and 181m, Vontier 167m, Kyndryl 167m then 191m

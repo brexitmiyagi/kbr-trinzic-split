@@ -1,0 +1,10 @@
+Trinzic (TZIC): 12-month value $30.98 a share
+  Revenue ($m)                      5,120     5,141     5,347
+  EBITDA ex add-back ($m)             475       461       479
+  EPS before amortization ($)        2.74      2.60      2.78
+  Net debt ($m), separation then year-end    1,521     1,370     1,213
+Post-spin KBR: 12-month value $22.23 a share
+  Revenue ($m)                      2,900     3,190     3,509
+  EBITDA ex add-back ($m)             376       341       333
+  EPS before amortization ($)        1.92      1.71      1.65
+  Net debt ($m), separation then year-end      178       -18      -208

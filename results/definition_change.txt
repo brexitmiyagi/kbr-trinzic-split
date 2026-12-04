@@ -1,0 +1,17 @@
+period  seg   reported add-back old basis last year  reported like-for-like
+Q1 2026 KBR        251       14       237       248     +1.2%         -4.4%
+Q2 2026 KBR        258       13       245       242     +6.6%         +1.2%
+Q3 2026 KBR        268       17       251       240    +11.7%         +4.6%
+Q1 2026 STS        137       13       124       135     +1.5%         -8.1%
+Q2 2026 STS        123       10       113       134     -8.2%        -15.7%
+Q3 2026 STS        147       13       134       128    +14.8%         +4.7%
+Q1 2026 MTS        138        1       137       139     -0.7%         -1.4%
+Q2 2026 MTS        158        3       155       136    +16.2%        +14.0%
+Q3 2026 MTS        145        4       141       138     +5.1%         +2.2%
+9M 2026 KBR: reported 777 (+6.4%), add-back 44, old basis 733 (+0.4%) vs 730
+9M 2026 STS: reported 407 (+2.5%), add-back 36, old basis 371 (-6.5%) vs 397
+9M 2026 MTS: reported 441 (+6.8%), add-back 8, old basis 433 (+4.8%) vs 413
+
+KBR's own estimate of the 2025 effect: ~20bp x 7786m = ~16m for a full year; 9M 2026 actual 44m (74bp of 9M revenue)
+guidance midpoint 1010m (+4.3% on 2025's 968m as guided); less ~59m of add-backs = 951m on the February definition (-1.7%)
+guidance low 980m on the February definition = 921m

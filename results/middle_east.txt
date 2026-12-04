@@ -1,0 +1,15 @@
+quarter     STS Mid East  share  ex-ME   US fixed price
+Q1 2025     637      152  23.9%    485  133         253
+Q2 2025     616      166  26.9%    450  122         195
+Q3 2025     605      172  28.4%    433  102         227
+Q1 2026     627      192  30.6%    435   82         257
+Q2 2026     676      213  31.5%    463   67         287
+Q3 2026     762      320  42.0%    442   79         338
+Q3: STS revenue +157m, of which Middle East +148m (94%); ex-Middle East 433 -> 442 (+2.1%); US 102 -> 79 (-23%); fixed price 227 -> 338 (+49%)
+9M: STS revenue +207m, of which Middle East +235m (114%); ex-Middle East 1368 -> 1340 (-2.0%); US 357 -> 228 (-36%); fixed price 675 -> 882 (+31%)
+2026-01-02: trade 566, unbilled 520, contract assets 280
+2026-04-03: trade 480, unbilled 559, contract assets 332
+2026-07-03: trade 492, unbilled 617, contract assets 360
+2026-10-02: trade 723, unbilled 577, contract assets 320
+trade receivables 566 -> 723 (+157m, +28%) in nine months; +231m in Q3 alone, when KBR revenue rose 44m on Q2
+9M operating cash flow 331m vs 506m; receivables used 218m vs 40m

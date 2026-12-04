@@ -1,0 +1,17 @@
+spin-off       carve-out yr cash/current   gap, pts of EBITDA   standalone yr cash/current
+Solventum      2023-12            0%           20.6            2025-12            65%
+Vontier        2020-12            3%           28.6            2022-12            99%
+Kyndryl        2021-12            1%            n/a            2023-03            70%
+GE HealthCare  2022-12          104%            n/a            2023-12            85%
+Embecta        2022-09           26%           12.9            2023-09           145%
+GXO            2020-12           64%            4.4            2022-12           156%
+Organon        2021-12           28%            n/a            2022-12            96%
+Fortrea        2022-12           50%            9.7            2024-12           151%
+Veralto        2022-12            0%           26.0            2024-12            90%
+Knife River    2022-12           52%            6.2            2024-12            89%
+Atmus          2022-12           37%           15.1            2025-12           107%
+
+median cash tax as a share of current tax: 28% in the carve-out year, 96% in the first full standalone year
+carve-outs that paid under 60% of current tax in cash: 9 of 11 (Solventum, Vontier, Kyndryl, Embecta, Organon, Fortrea, Veralto, Knife River, Atmus)
+carve-out tax gap as points of EBITDA, 8 companies with the data: median 14.0, range 4.4 to 28.6
+Trinzic 2025: 18% of current tax paid in cash; gap 12.1 points of operating income + D&A ($480m)

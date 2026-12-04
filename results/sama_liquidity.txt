@@ -1,0 +1,22 @@
+government deposits at SAMA: Dec 2025 431.8bn -> Oct 2026 334.7bn (-22.5%); Oct 2025 448.9bn (-25.4% y/y)
+  lowest year-end since 2021 was 431.8bn; October 2026 is below every year-end in the table
+bank claims on public sector: Dec 2025 909.9bn -> Oct 2026 971.2bn (+61.3bn)
+credit to construction                 Dec 2025 -> Oct 2026: +8.5%
+credit to electricity, gas and water   Dec 2025 -> Oct 2026: +24.1%
+total bank credit                      Dec 2025 -> Oct 2026: +6.4%
+3M SAIBOR minus repo rate, monthly average (bp):
+  2025-10    71
+  2025-11    47
+  2025-12    64
+  2026-01    60
+  2026-02    59
+  2026-03    62
+  2026-04    54
+  2026-05    50
+  2026-06    49
+  2026-07    59
+  2026-08    58
+  2026-09    51
+  2026-10    96
+October 2026 spread 96bp, the widest in the 13 months shown (previous high 71bp in 2025-10)
+same window last year: Dec 2024 464.1bn -> Oct 2025 448.9bn (-15.1bn); this year -97.1bn

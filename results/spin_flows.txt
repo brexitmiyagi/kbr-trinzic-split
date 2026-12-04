@@ -1,0 +1,10 @@
+  AMTM: 2.61m shares a day, 1.07% of shares outstanding
+  VVX: 0.36m shares a day, 1.13% of shares outstanding
+  CACI: 0.22m shares a day, 1.01% of shares outstanding
+  SAIC: 0.47m shares a day, 1.11% of shares outstanding
+  LDOS: 1.06m shares a day, 0.86% of shares outstanding
+median turnover 1.07% (KBR itself 1.49%); TZIC at that rate about 0.84m shares a day
+  KBR's retained stake: 15.67m TZIC shares = 18.7 days of normal volume
+  S&P MidCap 400 trackers, if TZIC goes to the SmallCap 600: 4.29m TZIC shares = 5.1 days of normal volume
+  technology, industrials and ESG ETFs (mandate mismatch): 1.00m TZIC shares = 1.2 days of normal volume
+  dividend and income ETFs, if TZIC pays none: 0.51m TZIC shares = 0.6 days of normal volume

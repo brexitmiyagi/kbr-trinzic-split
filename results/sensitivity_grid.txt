@@ -1,0 +1,17 @@
+
+post-spin KBR at peer 10.15% ($21.31); cells: TZIC value / one KBR share / rating
+                                          best year (2025)             2023-25 average           worst year (2024)
+none (0.0%)                            $48.00 / $45.47 BUY         $46.20 / $44.57 BUY        $37.66 / $40.30 HOLD
+2024-25, no factoring or Aspire (6.5%)        $41.76 / $42.35 HOLD        $39.96 / $41.46 HOLD        $31.42 / $37.18 SELL
+2024-25, no factoring (12.2%)         $36.32 / $39.63 HOLD        $34.52 / $38.73 SELL        $25.98 / $34.46 SELL
+2023-25 average (17.6%)               $31.18 / $37.06 SELL        $29.38 / $36.16 SELL        $20.84 / $31.89 SELL
+
+post-spin KBR at KBR's own 7.95% ($29.35); cells: TZIC value / one KBR share / rating
+                                          best year (2025)             2023-25 average           worst year (2024)
+none (0.0%)                            $48.00 / $53.52 BUY         $46.20 / $52.62 BUY         $37.66 / $48.35 BUY
+2024-25, no factoring or Aspire (6.5%)         $41.76 / $50.40 BUY         $39.96 / $49.50 BUY         $31.42 / $45.23 BUY
+2024-25, no factoring (12.2%)          $36.32 / $47.68 BUY         $34.52 / $46.78 BUY        $25.98 / $42.51 HOLD
+2023-25 average (17.6%)                $31.18 / $45.11 BUY         $29.38 / $44.21 BUY        $20.84 / $39.94 HOLD
+
+central case (average non-cash share, 2024-25 working capital without the factoring unwind and the Aspire repayment): TZIC $39.96, one KBR share $41.46
+multiples: TZIC $30.43, one KBR share $37.30

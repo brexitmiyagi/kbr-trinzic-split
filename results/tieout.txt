@@ -1,0 +1,11 @@
+ok  KBR gross debt = TLA + TLB + notes + revolver: 2557
+ok  KBR segments 9M: MTS + STS + corporate = consolidated EBITDA: 777
+ok  KBR revenue 9M = MTS + STS: 5935
+ok  Trinzic LTM EBITDA = FY2025 + 9M26 - 9M25: 483
+ok  Trinzic new debt = notes + TLA + TLB: 1720
+ok  post-spin baseline = STS 550 - 107 - 18: 425
+ok  KBR slide: 2.5bn - 0.8bn about equals Trinzic new debt (bn): 1700
+ok  distribution ratio: half a share each = 80.1% of Trinzic: 80.1
+ok  2025 STS equity earnings = sum of quarters: 177
+ok  Trinzic Q3 2026 EBITDA growth, Form 10 says 13% (126 vs 112): 12.5
+tie-out passed

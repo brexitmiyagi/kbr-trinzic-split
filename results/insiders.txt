@@ -1,0 +1,5 @@
+2026-05-13 Shad E. Evans       EVP and CFO     8,375 at $30.60 = $256,275
+2026-05-14 Lewis Von Thaer     Director        3,000 at $30.77 = $92,310
+2026-05-19 Carlos A. Sabater   Director       14,500 at $32.47 = $470,815
+2026-05-20 Jack B. Moore       Director        4,000 at $31.44 = $125,766
+total $945,166

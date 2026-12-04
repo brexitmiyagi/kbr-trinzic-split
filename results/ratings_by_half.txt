@@ -1,0 +1,25 @@
+Trinzic: cost of equity 9.43%
+  multiples, weighted                           value $30.43: BUY below $26.60, SELL above $29.14
+  cash flow built from the parts, full tax      value $39.96: BUY below $34.92, SELL above $38.27
+  published: BUY below $26.60 (both methods), SELL above $38.27 (both methods), HOLD in between
+post-spin KBR: cost of equity 10.15%
+  multiples, weighted                           value $21.92: BUY below $19.04, SELL above $20.85
+  cash flow, receivables settle at 84 days      value $21.31: BUY below $18.51, SELL above $20.27
+  published: BUY below $18.51 (both methods), SELL above $20.85 (both methods), HOLD in between
+  if post-spin KBR's receivables go back to 64 days, cash flow value $23.77, SELL line $22.60
+  at that SELL line, post-spin KBR turns HOLD once TZIC trades above about $29.54
+
+at KBR's close, the TZIC price sets post-spin KBR's implied price
+TZIC    Trinzic (mult / cf -> published)        implied post-spin KBR   post-spin KBR (mult / cf -> published)
+$24    BUY  / BUY  -> BUY                     $25.38               SELL / SELL -> SELL
+$26    BUY  / BUY  -> BUY                     $24.38               SELL / SELL -> SELL
+$28    HOLD / BUY  -> HOLD                    $23.38               SELL / SELL -> SELL
+$30    SELL / BUY  -> HOLD                    $22.38               SELL / SELL -> SELL
+$32    SELL / BUY  -> HOLD                    $21.38               SELL / SELL -> SELL
+$34    SELL / BUY  -> HOLD                    $20.38               HOLD / SELL -> HOLD
+post-spin KBR is a SELL on both methods while its implied price is above $20.85, i.e. TZIC under $33.06
+it's a SELL on at least one method while the implied price is above $20.27, i.e. TZIC under $34.22
+Trinzic carrying $23m a year of standalone cost: cash flow value $37.17; published BUY below $26.60, SELL above $35.60
+Trinzic carrying $45m a year of standalone cost: cash flow value $34.50; published BUY below $26.60, SELL above $33.04
+Trinzic carrying $93m a year of standalone cost: cash flow value $28.68; published BUY below $25.07, SELL above $29.14
+post-spin KBR on multiples if the advisory slice earns 20%: $23.10 (base $22.23)

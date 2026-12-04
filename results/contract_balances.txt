@@ -1,0 +1,4 @@
+post-spin KBR contract assets 224 -> 238 (+14m)
+post-spin KBR contract liabilities (customer advances and billings ahead of work) 229 -> 318 (+89m)
+receivables + contract assets - contract liabilities 436 -> 629 (+193m), against +268m in receivables alone
+read: contract assets barely moved, so revenue isn't running ahead of billing; the build is in invoices and unbilled amounts KBR has the right to bill. Customer advances offset about a third of it

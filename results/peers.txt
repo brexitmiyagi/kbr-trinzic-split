@@ -1,0 +1,13 @@
+tickergroup                  EV/EBITDA fwd EV/Sales fwd  implied margin
+AMTM  government services             8.13         0.68            8.4%
+VVX   government services             9.35         0.67            7.2%
+LDOS  government services             9.51         1.28           13.5%
+SAIC  government services            12.53         1.31           10.5%
+BAH   government services            12.57         1.41           11.2%
+CACI  government services            14.82         1.91           12.9%
+PSN   government services            14.13         1.18            8.4%
+J     engineering                    13.04         1.20            9.2%
+FLR   engineering                     8.22         0.30            3.6%
+KBR   whole company                   6.86         0.87           12.7%
+government services forward median 12.53x, range 8.13x-14.82x
+the two levered, services-heavy names (AMTM, VVX) average 8.74x

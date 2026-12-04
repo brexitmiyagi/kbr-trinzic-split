@@ -1,0 +1,11 @@
+Trinzic at $30.98 (multiples base): pair on with TZIC under $29.05, gap closes at $30.66 (KBR $37.54)
+Trinzic at $35.20 (12-month target): pair on with TZIC under $31.23, gap closes at $32.78 (KBR $37.54)
+Trinzic at $39.96 (cash flow): pair on with TZIC under $33.45, gap closes at $34.92 (KBR $37.54)
+
+TZIC    market pays for post-spin KBR   my post-spin KBR   TZIC upside   post-spin KBR upside   gap after borrow  (Trinzic $35.20)
+$24    $ 25.38                           $ 21.38             +46.7%        -15.8%                +62.0 pts
+$26    $ 24.38                           $ 21.62             +35.4%        -11.3%                +46.3 pts
+$28    $ 23.38                           $ 21.86             +25.7%         -6.5%                +31.8 pts
+$30    $ 22.38                           $ 22.11             +17.3%         -1.2%                +18.1 pts
+$32    $ 21.38                           $ 22.35             +10.0%         +4.6%                 +5.0 pts
+$34    $ 20.38                           $ 22.59              +3.5%        +10.9%                 -7.8 pts

@@ -1,0 +1,21 @@
+Trinzic: 8.5x x 473m = EV 4020m, less net debt 1521m = equity 2499m, $31.75 a share, $15.87 per KBR share
+KBR's 19.9% stake: 497m at my value, 486m after a 2.2% exchange discount (cost 11m, $0.09 a KBR share)
+post-spin KBR: 8.5x x core 357m + LNG 43m = EV 3080m; net debt 2118 + 199 - 1672 - 486 = 158m; equity 2922m, $23.17 a share
+value per KBR share: 15.87 + 23.17 + 0.165 = $39.21 vs $37.54 (+4.4%)
+
+Trinzic FCF check: >700m OCF over 3 years = 233m a year, capex under 1% of revenue (~41m) -> FCF ~192m = 7.7% yield on my equity value
+post-spin KBR FCF check: (425 EBITDA - 39 D&A - ~20 interest) x 0.73 = adj NI 267m, x 85% conversion target = 227m = 7.8% yield on my equity value (includes ~43m of LNG that stops)
+on KBR's own 2027 number (core 382m): $40.87 (+8.9%)
+
+price-implied post-spin KBR (Trinzic at 8.5x): equity 2712m, EV 2870m
+  = 7.9x my core, 6.8x KBR's >425m, 10.0x the 282m 2026 core
+
+value per KBR share, post-spin KBR multiple (rows) x Trinzic multiple (cols)
+            7.5x     8.0x     8.5x     9.0x     9.5x    10.0x
+   7.5x    32.64    34.51    36.37    38.24    40.11    41.97
+   8.0x    34.05    35.92    37.79    39.66    41.52    43.39
+   8.5x    35.47    37.34    39.21    41.07    42.94    44.81
+   9.0x    36.89    38.76    40.62    42.49    44.36    46.22
+   9.5x    38.30    40.17    42.04    43.91    45.77    47.64
+  10.0x    39.72    41.59    43.46    45.32    47.19    49.06
+  10.5x    41.14    43.01    44.87    46.74    48.61    50.47

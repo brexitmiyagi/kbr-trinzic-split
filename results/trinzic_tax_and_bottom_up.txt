@@ -1,0 +1,28 @@
+current tax vs cash tax ($m): 2023 59 vs 14 (gap 45), 2024 55 vs 13 (gap 42), 2025 71 vs 13 (gap 58)
+
+conversion (operating cash flow / EBITDA), as reported and with full current tax
+  2023: reported 31.7% -> 19.0%;  without one-offs 31.7% -> 19.0%
+  2024: reported 42.0% -> 31.5%;  without one-offs 57.5% -> 47.0%
+  2025: reported 94.6% -> 81.5%;  without one-offs 65.8% -> 52.7%
+  2023-25 slide average 58.3% -> 46.2% with full tax ($145m paid by KBR over three years)
+  LTM 84.9% -> about 71.8% if the 2025 tax gap (13.1% of EBITDA) carried on (the nine-month cash tax isn't disclosed)
+  management's 2027-29 target needs 68.7%, after tax
+
+2025 working capital lines added 85m, of which the $128m claim (other assets fell from 101m to 20m); without it working capital took -43m. So the clean year wasn't flattered by working capital, only by tax
+
+Trinzic cash flow value and one KBR share at restated conversions
+  2023-25 average, full tax              46.2%: TZIC $21.32, one KBR share $32.13 SELL
+  2025 without one-offs, full tax        52.7%: TZIC $26.60, one KBR share $34.77 SELL
+  LTM, full tax (estimate)               71.8%: TZIC $42.17, one KBR share $42.56 HOLD
+
+built from the parts, 2027E ($m)
+  share of adjusted EBITDA that didn't reach pre-tax, pre-interest, pre-working-capital cash: 2023 18.2%, 2024 29.5%, 2025 19.8% (2023 without the $155m legal settlement)
+  (that 22.6% measure stripped all working capital lines, which also removed the tax add-back, so it held the tax gap; replaced below)
+  EBITDA 461, less the non-cash part (7.1%) -> 428; interest 124; cash tax 46 (22.6% book rate x 92% current); capex 41; working capital 1; free cash flow to equity 216
+  value a TZIC share at 9.43% with working capital flat: $46.20  (target-scaled at the 2025 rate: $37.23; multiples $30.43)
+  operating cash flow after interest 2027-29 about 801m against management's 'more than $700m'
+  non-cash part as 2025 (best year): $48.00
+  non-cash part as 2024 (worst): $37.66
+  with $23m of standalone cost: $43.14
+  with $45m of standalone cost: $40.20
+one KBR share with Trinzic built from the parts (working capital flat) and post-spin KBR at 84 days: $44.57 BUY (HOLD needs $38.96)

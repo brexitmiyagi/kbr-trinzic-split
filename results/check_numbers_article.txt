@@ -1,0 +1,2 @@
+259 numbers in the article; 255 matched to repo output, data or the filed-figures list
+check by hand: ['$1.52', '$3.19', '840,000']

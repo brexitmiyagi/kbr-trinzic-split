@@ -1,0 +1,20 @@
+covenants (both build Consolidated EBITDA from GAAP net income; I found no clause adding JV EBITDA back)
+  KBR      Consolidated Net Leverage Ratio max        4.00x  ongoing
+  KBR      Consolidated Interest Coverage Ratio min   3.00x  ongoing
+  Trinzic  Consolidated Net Leverage Ratio max        4.50x  first test date through about Sep 30 2027
+  Trinzic  Consolidated Net Leverage Ratio max        4.25x  after about Sep 30 2027
+  Trinzic  Consolidated Interest Coverage Ratio min   2.50x  ongoing
+
+2026 short-term incentive weights (2026 targets not disclosed)
+  business function (inc Business Group Adjusted EBITDA                    20% -> 40%
+  business function (inc Business Group Adjusted Operating Cash Flow       20% -> 30%
+  business function (inc KPIs (budgeted revenue and the transaction)         - -> 25%
+  business function (inc Zero Harm                                           - -> 5%
+  corporate staff        KBR Adjusted EPS                                    - -> 45%
+  corporate staff        KBR Adjusted Operating Cash Flow                    - -> 25%
+
+advisory split inputs
+  advisory/technology share of revenue   30%     KBR Investor Day transcript: "approximately 30% of our revenue already comes from advisory technical consulting and technology"
+  advisory margin                        18%     my estimate; KBR slide 60 says high-teens margin for advisory-led peers
+  advisory multiple                      12.05x  midpoint of KBR slide 60 advisory-led range 9.2x-14.9x (Stantec Tetra Tech WSP)
+  rest of own operations multiple        6.3x    midpoint of KBR slide 60 energy delivery range 6.0x-6.6x (Fluor Worley)

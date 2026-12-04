@@ -1,0 +1,7 @@
+method,value_per_kbr_share,return_vs_price,rating
+"A KBR definition, 8.5x",39.21,0.0444,HOLD
+"B add-back stripped, 8.5x",34.43,-0.0829,SELL
+C JVs valued separately (base),34.88,-0.0708,SELL
+"D proportionate, JV debt ~$175m",37.82,0.0075,SELL
+"D proportionate, JV debt ~$349m",36.44,-0.0294,SELL
+"D proportionate, JV debt ~$524m",35.05,-0.0662,SELL

@@ -1,0 +1,25 @@
+add-back 9M: STS 36m, MTS 8m; 2026E with Q4 at the Q3 rate: STS 49m, MTS 12m
+KBR's footnote: about 20bp of 2025 margin = about 16m for all of 2025 (before the SWAT deal)
+post-spin core 2026E: 282m as KBR defines it, 233m without the add-back
+STS ex-LNG margin without the add-back: 2021 13.8%, 2026E 12.3%; incremental 10.8%
+2027E core without the add-back: 233 + 31 growth + 34 savings = 298m (vs 357m on KBR's definition)
+Trinzic 2027E: 473m less about 12m of add-back = 461m
+
+consistent basis, 8.5x both: Trinzic $30.45 a share ($15.23 per KBR share); post-spin KBR EV 2579m, net debt 178m, $19.04
+value per KBR share 15.23 + 19.04 + 0.165 = $34.43 vs $37.54 (-8.3%)
+on KBR's definition: $39.21 (+4.4%)
+if the 2027 LNG is zero as well: $34.09
+post-spin KBR multiple the price needs, Trinzic at 8.5x on the same basis: about 9.9x
+
+consistent-basis value per KBR share, post-spin KBR multiple (rows) x Trinzic multiple (cols)
+            7.5x     8.0x     8.5x     9.0x     9.5x
+   7.5x    28.42    30.24    32.06    33.88    35.70
+   8.0x    29.61    31.43    33.25    35.06    36.88
+   8.5x    30.79    32.61    34.43    36.25    38.07
+   9.0x    31.97    33.79    35.61    37.43    39.25
+   9.5x    33.15    34.97    36.79    38.61    40.43
+  10.0x    34.34    36.16    37.98    39.80    41.62
+
+expected return -8.3% vs cost of equity 8.79%: SELL
+SELL above $33.17, BUY below $30.26
+cost of the stake discount: 11m; half-turn on post-spin KBR 1.18, on Trinzic 1.82

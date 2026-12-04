@@ -1,0 +1,10 @@
+(1) peer choice, value of one KBR share (multiples)
+                                          Trinzic 8.1x (Amentum)             8.5x (base)              9.4x (V2X)           9.5x (Leidos)  12.5x (gov services me
+KBR's slide 60 midpoints (base)                    36.69   SELL            37.88   SELL            40.62   HOLD            41.13   HOLD            50.86    BUY 
+all of post-spin KBR at Fluor's 8.2x               33.07   SELL            34.26   SELL            37.00   SELL            37.52   SELL            47.24    BUY 
+all of post-spin KBR at Jacobs' 13.0x              43.71    BUY            44.90    BUY            47.64    BUY            48.16    BUY            57.88    BUY 
+
+(2) Trinzic DCF if it misses management's cash flow target (own discount rate)
+  100% of target: FCF 2027E 192m, Trinzic DCF $39.58 (multiples $30.98); total $41.26 HOLD; return at TZIC $28 11.4% vs its 9.43% cost
+  80% of target: FCF 2027E 154m, Trinzic DCF $31.66 (multiples $30.98); total $37.30 SELL; return at TZIC $28 9.7% vs its 9.43% cost
+  60% of target: FCF 2027E 115m, Trinzic DCF $23.75 (multiples $30.98); total $33.35 SELL; return at TZIC $28 7.9% vs its 9.43% cost

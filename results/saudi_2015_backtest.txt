@@ -1,0 +1,15 @@
+Al-Khodari (government-paid)
+  2015-12-31: receivables SAR 657m, of which over a year old SAR 166m (25%); 73% owed by government; revenue SAR 1570m (days of revenue 153, distorted by falling revenue)
+  2016-12-31: receivables SAR 631m, of which over a year old SAR 219m (35%); 78% owed by government; revenue SAR 1060m (days of revenue 217, distorted by falling revenue)
+  2017-12-31: receivables SAR 593m, of which over a year old SAR 305m (51%); 81% owed by government; revenue SAR 519m (days of revenue 417, distorted by falling revenue)
+  2015 to 2017: overdue balance +84%, total receivables -10%, revenue -67%
+  2015 to 2016 (the decree year): overdue balance +32%
+Técnicas Reunidas (Aramco and SABIC)
+  2014-12-31: receivables EUR 1437m, revenue EUR 3149m, 167 days
+  2015-12-31: receivables EUR 2402m, revenue EUR 4188m, 209 days
+  2016-12-31: receivables EUR 2406m, revenue EUR 4793m, 183 days
+  2017-12-31: receivables EUR 2786m, revenue EUR 5068m, 201 days
+  2015 to 2016: receivables +0.2%, revenue +14.4% (revenue grew, so days are a fair measure here)
+official: arrears from end-2015, royal decree to pay them Nov 11 2016, payments resumed late 2016
+limit: I couldn't get Al-Khodari's 2014 balance sheet, so this can't show the build led the official admission
+limit: I don't have Técnicas' ageing on the same basis, so the two contractors are on different measures

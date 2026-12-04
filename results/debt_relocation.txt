@@ -1,0 +1,29 @@
+Trinzic new debt: notes 500 + TLA 720 + TLB 500 = 1720m
+cash sent to KBR (internal cash distribution): 1672m
+KBR gross debt Oct 2 2026: 2557m
+KBR's slide: about 2.5bn today, about 0.8bn at separation, about 0.4bn after the stake is sold
+two companies together at separation: 1720 + 800 = 2520m vs 2557m today
+after the retained stake is swapped for KBR debt: 2120m
+
+what each piece of money costs (%):
+   0.89  KBR swap March 2020 (ends January 2027)
+   3.27  KBR swap September 2024 (ends August 2027)
+   3.39  KBR swap April 2025 (ends August 2027)
+   3.43  KBR swap September 2022 (ends January 2027)
+   3.61  KBR swap March 2023 (ends January 2027)
+   4.75  KBR 4.750% notes due 2028 (coupon)
+   5.00  KBR weighted average rate, 9M 2026, after swaps
+   5.49  Trinzic term loan A at SOFR + 1.50%
+   5.99  Trinzic term loan B at SOFR + 2.00%
+   6.23  ICE BofA BBB corporate index yield
+   6.97  ICE BofA BB high yield index yield
+   7.10  Trinzic pro forma effective rate (Form 10, FY2025 basis)
+   7.25  Trinzic 7.250% notes due 2035 (coupon)
+
+swaps ending January 2027: 955m at an average fixed 2.40%, vs SOFR 3.99% today
+  rolling those to today's SOFR adds about 15m a year of interest, spin or no spin
+
+KBR interest, 9M 2026 run-rate: 144m a year
+Trinzic pro forma interest (Form 10): 129m a year, effective about 7.1%
+  KBR at separation: 800m at about 5.0% (my estimate) = 40m; two companies together 169m
+  KBR after the stake swap: 400m at about 5.0% (my estimate) = 20m; two companies together 149m

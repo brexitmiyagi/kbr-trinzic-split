@@ -1,0 +1,4 @@
+curve Dec 2: 3m 4.33%, 2y 4.86%, 10y 5.07%, 30y 5.42%, SOFR 3.99%
+Trinzic floating debt 1220m of 1720m = 71%
+each 1 point on SOFR = 12.2m a year of interest
+2-year minus SOFR = 0.87 points; if SOFR moved to the 2-year, +10.6m a year

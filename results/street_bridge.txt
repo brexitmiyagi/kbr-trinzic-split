@@ -1,0 +1,14 @@
+consensus 2026 EPS $4.06, 2027 $4.02 (range $3.83 to $4.25); mine 2027 $3.33
+consensus 2027 revenue $8,450m (range 8,240 to 8,630); mine, both halves $8,331m
+
+walk from the 2026 consensus to my 2027, per KBR share
+  2026 consensus                         $ 4.06
+  LNG joint venture income winds down    -$0.61  (143m to 43m)
+  cost of two public companies           -$0.57  (about 93m a year)
+  interest on the new structure          -$0.03  (144m to 149m)
+  operating growth and everything else   +$0.48
+  my 2027                                $ 3.33
+
+spin items together: $1.22. The Street goes from $4.06 to $4.02, so with those items in it would need +$1.18 of operating growth (29% of 2026 EPS) on 5.4% revenue growth; mine is +$0.48 (12%)
+even the lowest 2027 estimate, $3.83, is $0.50 above mine
+read: most of the gap looks like estimates not yet rebuilt for the spin, not a disagreement about the business. That's an inference from the totals; the page doesn't show what each analyst assumes

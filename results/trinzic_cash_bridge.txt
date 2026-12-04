@@ -1,0 +1,28 @@
+year   adj EBITDA  OI+D&A  JV cash-earn  leases  other  = pre-tax cash   non-cash share
+2023         357     392            8     -29    -12  =    359          -0.6%
+2024         400     406            4     -34    -40  =    336          16.0%
+2025         444     480           -1     -43    -15  =    421           5.2%
+2023-25: adjusted EBITDA 1201m, pre-tax pre-interest cash before working capital 1116m, non-cash share 7.1%
+  named: adjusted EBITDA sits 77m below operating income plus D&A; joint ventures paid out +11m more than they earned; lease payments -106m; other non-cash items -67m
+
+2025 operating cash flow rebuilt: pre-tax cash 421 - interest 13 -1 other - current tax 71 + working capital lines +85 -1 pension = 420 (reported 420)
+  the working capital lines hold the 58m of tax not paid in cash and the $128m claim; without both they took -101m
+  2025 with full tax, without the claim: 52.7% of EBITDA; with full tax, without the claim, and working capital flat: 75.5%
+  transfers to parent 2025: -365m in equity, -349m in cash (non-cash difference -16m)
+
+working capital, without the tax add-back and one-offs ($m)
+  2023:   -38m (-10.6% of EBITDA); receivables sold change not disclosed for 2023
+  2024:   -72m (-18.0% of EBITDA); without the fall in receivables sold   -43m (-10.8%)
+  2025:  -101m (-22.7% of EBITDA); without the fall in receivables sold   -60m (-13.5%)
+  2023-25 average drag 17.6% of EBITDA; 2024-25 without the factoring unwind 12.2%
+  2023 D&A 75 = PP&E 19 + intangibles 33 + operating ROU 23 (75)
+  2024 D&A 89 = PP&E 22 + intangibles 40 + operating ROU 27 (89)
+  2025 D&A 103 = PP&E 21 + intangibles 52 + operating ROU 30 (103)
+  2023 adjusted EBITDA removes pension income -40, adds back acquisition and restructuring 4
+  2024 adjusted EBITDA removes pension income -47, adds back acquisition and restructuring 16 and legacy legal 24
+  2025 adjusted EBITDA removes pension income -43, adds back acquisition and restructuring 7
+  pension income removed over 2023-25: -130m
+
+2025 drain -101m: receivables sold fell -41m; Aspire subcontracting liabilities fell 48m (proxy for the one-off repayment inside payables); the rest -12m, which includes accrued salaries of -19m
+2024 drain -72m: receivables sold fell -29m; accrued salaries -27m (MD&A names it); other assets and liabilities -35m
+recurring drain, 2024-25, without the factoring unwind and the Aspire repayment: 6.5% of EBITDA (estimate)

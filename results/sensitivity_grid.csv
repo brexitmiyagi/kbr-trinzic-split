@@ -1,0 +1,25 @@
+post_spin_rate,wc_case,wc_drag,noncash_case,noncash_share,tzic_value,kbr_value,rating
+post-spin KBR at peer 10.15%,none,0.0,best year (2025),0.052,48.0,45.47,BUY
+post-spin KBR at peer 10.15%,none,0.0,2023-25 average,0.0708,46.2,44.57,BUY
+post-spin KBR at peer 10.15%,none,0.0,worst year (2024),0.16,37.66,40.3,HOLD
+post-spin KBR at peer 10.15%,"2024-25, no factoring or Aspire",0.0652,best year (2025),0.052,41.76,42.35,HOLD
+post-spin KBR at peer 10.15%,"2024-25, no factoring or Aspire",0.0652,2023-25 average,0.0708,39.96,41.46,HOLD
+post-spin KBR at peer 10.15%,"2024-25, no factoring or Aspire",0.0652,worst year (2024),0.16,31.42,37.18,SELL
+post-spin KBR at peer 10.15%,"2024-25, no factoring",0.122,best year (2025),0.052,36.32,39.63,HOLD
+post-spin KBR at peer 10.15%,"2024-25, no factoring",0.122,2023-25 average,0.0708,34.52,38.73,SELL
+post-spin KBR at peer 10.15%,"2024-25, no factoring",0.122,worst year (2024),0.16,25.98,34.46,SELL
+post-spin KBR at peer 10.15%,2023-25 average,0.1757,best year (2025),0.052,31.18,37.06,SELL
+post-spin KBR at peer 10.15%,2023-25 average,0.1757,2023-25 average,0.0708,29.38,36.16,SELL
+post-spin KBR at peer 10.15%,2023-25 average,0.1757,worst year (2024),0.16,20.84,31.89,SELL
+post-spin KBR at KBR's own 7.95%,none,0.0,best year (2025),0.052,48.0,53.52,BUY
+post-spin KBR at KBR's own 7.95%,none,0.0,2023-25 average,0.0708,46.2,52.62,BUY
+post-spin KBR at KBR's own 7.95%,none,0.0,worst year (2024),0.16,37.66,48.35,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring or Aspire",0.0652,best year (2025),0.052,41.76,50.4,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring or Aspire",0.0652,2023-25 average,0.0708,39.96,49.5,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring or Aspire",0.0652,worst year (2024),0.16,31.42,45.23,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring",0.122,best year (2025),0.052,36.32,47.68,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring",0.122,2023-25 average,0.0708,34.52,46.78,BUY
+post-spin KBR at KBR's own 7.95%,"2024-25, no factoring",0.122,worst year (2024),0.16,25.98,42.51,HOLD
+post-spin KBR at KBR's own 7.95%,2023-25 average,0.1757,best year (2025),0.052,31.18,45.11,BUY
+post-spin KBR at KBR's own 7.95%,2023-25 average,0.1757,2023-25 average,0.0708,29.38,44.21,BUY
+post-spin KBR at KBR's own 7.95%,2023-25 average,0.1757,worst year (2024),0.16,20.84,39.94,HOLD

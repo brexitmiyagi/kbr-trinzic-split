@@ -1,0 +1,13 @@
+year    EBITDA   OCF  reported  ex one-offs  before working capital
+2023      357   113    31.7%      31.7%        29.7%
+2024      400   168    42.0%      57.5%        49.5%
+2025      444   420    94.6%      65.8%        75.5%
+LTM Q3 2026 EBITDA 483, OCF 410: reported 84.9%, before working capital 72.3% (the $128m one-off sits in both FY2025 and 9M 2025, so it drops out)
+2023-25 total OCF 701m, which is the slide's 'about $700 million'; 58.4% of EBITDA
+receivables sold and outstanding: 135 -> 106 -> 65 -> 65m. Less selling cut OCF by 29m in 2024 and 41m in 2025, so it didn't flatter the history
+
+conversion      share of target  Trinzic DCF  one KBR share
+2023-25 slide average           58.3%     79%   $ 31.14   $ 37.05 SELL
+2025 without the $128m          65.8%     94%   $ 37.23   $ 40.09 HOLD
+2025 before working capital     75.5%    114%   $ 45.11   $ 44.03 BUY
+LTM Q3 2026 reported            84.9%    133%   $ 52.79   $ 47.87 BUY

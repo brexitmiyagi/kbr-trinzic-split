@@ -1,0 +1,17 @@
+quarter  VG capex  STS equity  equity per $ of VG capex
+2024Q3      2527          18     0.7%
+2024Q4      2381           3     0.1%
+2025Q1      2216          35     1.6%
+2025Q2      1432          43     3.0%
+2025Q3      1135          62     5.5%
+2025Q4       772          37     4.8%
+2026Q1       321          41    12.8%
+2026Q2       283          41    14.5%
+2026Q3       210          48    22.9%
+
+9M VG Plaquemines capex: 4783 -> 814 (-83%)
+9M KBR STS equity earnings: 140 -> 130 (-7%)
+STS equity earnings per $ of VG spend: 2.9% -> 16.0%
+CFO's LNG contribution $115m as a share of 9M 2026 VG spend: 14.1%
+Q4 2024 -> Q3 2025 STS equity earnings: 3 -> 62
+If the $43m of 2027 LNG goes to zero at 1x: 0.34 dollars a KBR share

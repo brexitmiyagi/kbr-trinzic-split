@@ -1,0 +1,7 @@
+VNT   2021-01-14  offered $33.50 vs $33.99 close: -1.4%  (debt-for-equity exchange then public offering)
+KD    2022-05-23  debt-for-equity exchange recorded at $13.95 a share, no priced offering
+GEHC  2023-06-08  offered $78.00 vs $80.48 close: -3.1%  (debt-for-equity exchange plus secondary)
+SOLV  2025-08-14  offered $73.65 vs $74.38 close: -1.0%  (secondary offering by 3M)
+AMTM  2025-03-12  offered $16.50 vs $19.99 close: -17.5%  (debt-for-equity exchange)
+median of the four priced disposals -2.3%; only Amentum was more than 10% under
+value at the median discount (my base): KBR $37.88, post-spin KBR $22.22, SELL; at Amentum's 17.5%: $37.29 and $21.64

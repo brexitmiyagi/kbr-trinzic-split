@@ -1,0 +1,14 @@
+13F filers since mid-2026: 431, 134.6m KBR shares (KBR has 126.1m; 13F double-counts some lent shares)
+  everyone else (mostly active managers and banks)  80.4m KBR -> 40.2m TZIC
+  index and systematic houses                       43.9m KBR -> 21.9m TZIC
+  hedge funds and quant                             10.3m KBR ->  5.2m TZIC
+largest single holder: Fmr Llc 18.9m KBR (15% of KBR)
+
+ETFs by mandate (KBR shares -> TZIC shares they receive), against KBR's retained 15.67m TZIC
+  all ETFs                               25.10m KBR -> 12.55m TZIC (80.1% of the stake)
+  S&P MidCap 400 trackers and variants    8.57m KBR ->  4.29m TZIC (27.4% of the stake)
+  dividend or income                      1.03m KBR ->  0.51m TZIC ( 3.3% of the stake)
+  ESG or sustainability                   0.20m KBR ->  0.10m TZIC ( 0.6% of the stake)
+  aerospace and defense                   0.73m KBR ->  0.37m TZIC ( 2.3% of the stake)
+  technology                              1.60m KBR ->  0.80m TZIC ( 5.1% of the stake)
+  industrials or infrastructure           0.21m KBR ->  0.10m TZIC ( 0.7% of the stake)

@@ -1,0 +1,12 @@
+Trinzic        Revenue                                 5,120     5,141     5,347
+Trinzic        Adjusted EBITDA (no JV add-back)          475       461       479
+Trinzic        EPS before amortization ($)                        2.60      2.78
+Trinzic        Free cash flow to equity                            186       191
+Post-spin KBR  Revenue                                 2,900     3,190     3,509
+Post-spin KBR  Adjusted EBITDA (no JV add-back)          376       341       333
+Post-spin KBR  EPS before amortization ($)                        1.71      1.65
+Post-spin KBR  Free cash flow to equity (84 days)                  200       144
+
+12-month targets: TZIC $35.20 (multiples $30.43, cash flow $39.96); post-spin KBR $21.61 (multiples $21.92, cash flow $21.31)
+together, one KBR share (one post-spin KBR share plus half a TZIC share): $39.21
+Trinzic EPS per TZIC share; post-spin KBR EPS per KBR share; $m otherwise. 2026E EPS and FCF left blank: the halves report as one company until Jan 4

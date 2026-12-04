@@ -1,0 +1,11 @@
+FY2026 prime obligations: $3,079m over 665 awards; the 91 largest cover $2,775m (90%)
+  contract or vehicle ends 2026 or earlier  $   451m  16.3% of covered
+  contract or vehicle ends 2027             $   450m  16.2% of covered
+  contract or vehicle ends 2028             $   681m  24.5% of covered
+  contract or vehicle ends 2029 or later    $ 1,194m  43.0% of covered
+Air Force IDIQ FA807518D0015 (orders end 31 Mar 2028): $476m
+LOGCAP V W52P1J19D0044 (orders end 2 Mar 2030): $719m
+  80GSFC22CA020: $142m, ends 2027-05-31, GROUND SYSTEMS AND MISSION OPERATIONS (GSMO-3)
+  FA880819C0006: $80m, ends 2027-02-26, PROCURING SYSTEMS ENGINEERING  INTEGRATION AND TEST SUPPORT 
+  80JSC017C0006: $61m, ends 2026-07-31, IGF::CT::IGFMSOC FPDS-NG MISSION SYSTEMS OPERATIONS CONTRACT
+  80GSFC19C0013: $20m, ends 2026-06-30, THE OVERALL SCOPE OF THIS CONTRACT IS TO PROVIDE WALLOPS RAN
